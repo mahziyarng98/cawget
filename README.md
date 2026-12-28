@@ -14,7 +14,7 @@ Cawget is an independent implementation. It uses no third-party proprietary code
 Download a package from the [Releases page](https://github.com/mahziyarng98/cawget/releases):
 
 - **AppImage** (any x86_64 Linux, no installation): `chmod +x Cawget_<version>_amd64.AppImage`, then run it.
-- **Debian / Ubuntu:** `sudo apt install ./Cawget_<version>_amd64.deb`, then start **Cawget** from the menu.
+- **Debian / Ubuntu (amd64):** add the [signed upstream APT repository](https://github.com/mahziyarng98/apt#install) once, then run `sudo apt install cawget`. Alternatively, install a downloaded package with `sudo apt install ./Cawget_<version>_amd64.deb`.
 - **Fedora / openSUSE:** `sudo dnf install ./Cawget-<version>-1.x86_64.rpm` (or `zypper install`).
 - **Flatpak bundle** (x86_64, *not on Flathub*): the available bundle is **0.1.1**, from the
   [0.1.1 release](https://github.com/mahziyarng98/cawget/releases/tag/v0.1.1); **0.1.2 has no Flatpak bundle**.

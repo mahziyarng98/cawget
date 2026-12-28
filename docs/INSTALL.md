@@ -64,6 +64,18 @@ GTK and WebKitGTK libraries it needs.
 
 ## Debian, Ubuntu and derivatives (.deb)
 
+### Signed APT repository
+
+On amd64 Debian 12+ or Ubuntu 24.04+, follow the [one-time repository setup](https://github.com/mahziyarng98/apt#install), then:
+
+```sh
+sudo apt install cawget
+```
+
+Updates are available through normal APT upgrades after upstream releases are successfully published to the repository. This is the project's own signed repository, not the official Debian or Ubuntu archive. The repository checks installation plans on Debian 12 and Ubuntu 24.04 before deploying; the checks do not imply desktop runtime testing.
+
+### Install a downloaded Debian package
+
 1. Download `Cawget_<version>_amd64.deb` (and `SHA256SUMS`, see above).
 2. Open a terminal in the folder where the file is, then install it:
 
@@ -72,7 +84,7 @@ GTK and WebKitGTK libraries it needs.
    ```
 
    The leading `./` matters: it tells `apt` to install this file from the current folder. Without it, `apt`
-   would look for a package of that name in its online repositories and fail. `apt` also installs the libraries
+   would look for a package of that name in its configured repositories (which requires adding the upstream repository if it is not already available). `apt` also installs the libraries
    the package needs (WebKitGTK 4.1, GTK 3, the tray library) from your distribution.
 
 3. Start Cawget from your application menu (it is listed as **Cawget**), or type `cawget` in a terminal.
